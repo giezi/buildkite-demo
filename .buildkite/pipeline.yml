@@ -9,4 +9,4 @@ steps:
       # region: BIT1
     command: |
       echo "Running on Studio CP — $BUILDKITE_AGENT_NAME"
-      uname -a
+      bash hello.sh
