@@ -1,6 +1,6 @@
 # Buildkite Demo
 
-Simple demo project for testing Buildkite pipelines on Studio CP.
+Simple demo project for testing Buildkite pipelines on CP.
 
 ## Run locally
 
