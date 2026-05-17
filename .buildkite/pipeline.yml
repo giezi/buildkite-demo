@@ -1,0 +1,12 @@
+# .buildkite/pipeline.yml
+steps:
+  - label: "studio-cp container build"
+    agents:
+      queue: default
+      # Per-job overrides (optional):
+      # image: studio-bk-node-22
+      # flavor: c1.large
+      # region: BIT1
+    command: |
+      echo "Running on Studio CP — $BUILDKITE_AGENT_NAME"
+      uname -a
