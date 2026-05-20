@@ -1,0 +1,11 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: [self-hosted, studio]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash hello.sh
